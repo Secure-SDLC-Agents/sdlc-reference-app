@@ -1,7 +1,13 @@
 schema: sdlc-state/v1
-current_phase: inception
+current_phase: requirements
 phases:
   inception:
+    status: approved
+    approved_by: Usman Ahmad
+    date: 2026-12-29
+    gate_report: docs/sdlc/reports/sdlc/2026-12-29-gate-inception.md
+    evidence: [.sdlc/profile.yaml, docs/sdlc/00-profile.md, docs/sdlc/reports/sdlc/2026-12-29-gate-inception.md]
+  requirements:
     status: in-progress
 versions:
   sdlc: 0.1.0
