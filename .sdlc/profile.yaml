@@ -1,4 +1,4 @@
-# Proposed. The owner approves it at the inception gate.
+# Approved by the owner at the inception gate (.sdlc/state.yaml).
 schema: sdlc-profile/v1
 app:
   name: sdlc-reference-app

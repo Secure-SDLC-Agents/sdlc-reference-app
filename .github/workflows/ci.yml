@@ -16,9 +16,9 @@ jobs:
     permissions:
       contents: read
       security-events: write
-    uses: Secure-SDLC-Agents/sdlc-guardrails/.github/workflows/scan.yml@75847b1d309c050ef0ef5f937e69dd54f7131f99 # main, before v0.1.0
+    uses: Secure-SDLC-Agents/sdlc-guardrails/.github/workflows/scan.yml@6bd7332c45fe37ad6329f8f6557ca6b2e17bdcff # v0.1.0
 
   node-quality:
     permissions:
       contents: read
-    uses: Secure-SDLC-Agents/sdlc-guardrails/.github/workflows/node-quality.yml@75847b1d309c050ef0ef5f937e69dd54f7131f99 # main, before v0.1.0
+    uses: Secure-SDLC-Agents/sdlc-guardrails/.github/workflows/node-quality.yml@6bd7332c45fe37ad6329f8f6557ca6b2e17bdcff # v0.1.0
