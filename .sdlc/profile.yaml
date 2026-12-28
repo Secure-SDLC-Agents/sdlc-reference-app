@@ -1,0 +1,26 @@
+# Proposed. The owner approves it at the inception gate.
+schema: sdlc-profile/v1
+app:
+  name: sdlc-reference-app
+  description: Pilot application of SDLC Agents, built with the agents as they become ready
+  type: [api]
+repository:
+  visibility: public
+stack:
+  language: typescript
+  databases: [postgresql]
+  package_manager: npm
+hosting:
+  cloud: aws
+  runtime: ec2-docker-compose
+  iac: terraform
+  environments: [prod]
+exposure: internet
+data:
+  classification: internal
+  pii: true
+  payments: false
+  health: false
+ai:
+  uses_llm: false # changes when a feature with a model is designed
+assurance_level: standard

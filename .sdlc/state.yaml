@@ -1,0 +1,7 @@
+schema: sdlc-state/v1
+current_phase: inception
+phases:
+  inception:
+    status: in-progress
+versions:
+  sdlc: 0.1.0
