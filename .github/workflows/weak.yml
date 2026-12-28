@@ -1,0 +1,8 @@
+name: weak
+on: workflow_call # never runs
+jobs:
+  weak:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "${{ github.event.pull_request.title }}"
