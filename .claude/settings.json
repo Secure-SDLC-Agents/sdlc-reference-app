@@ -1,0 +1,47 @@
+{
+  "extraKnownMarketplaces": {
+    "sdlc-hub": {
+      "source": {
+        "source": "github",
+        "repo": "Secure-SDLC-Agents/sdlc-hub",
+        "ref": "c674704b97a0611abd130fbbfb1a71fb4793a364"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "sdlc@sdlc-hub": true
+  },
+  "permissions": {
+    "deny": [
+      "Read(.env)",
+      "Read(.env.*)",
+      "Read(*.env)",
+      "Read(!.env.example)",
+      "Read(!.env.sample)",
+      "Read(!.env.template)",
+      "Read(*.pem)",
+      "Read(*.key)",
+      "Read(*.p12)",
+      "Read(*.pfx)",
+      "Read(*.jks)",
+      "Read(*.keystore)",
+      "Read(id_rsa)",
+      "Read(id_dsa)",
+      "Read(id_ecdsa)",
+      "Read(id_ed25519)",
+      "Read(*.tfvars)",
+      "Read(*.tfvars.json)",
+      "Read(*.tfstate)",
+      "Read(*.tfstate.backup)",
+      "Read(.git-credentials)",
+      "Read(.netrc)",
+      "Read(.pgpass)",
+      "Read(.pypirc)",
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.gnupg/**)",
+      "Read(~/.kube/config)",
+      "Read(~/.docker/config.json)"
+    ]
+  }
+}
