@@ -11,7 +11,7 @@ Pilot application of SDLC Agents, built with the agents as they become ready.
 | Stack | TypeScript (npm); databases postgresql |
 | Hosting | AWS, Docker Compose on EC2, Terraform; environments prod |
 | Exposure | internet |
-| Data | internal; personal data yes; payments no; health no |
+| Data | confidential; personal data yes; payments no; health no |
 | AI | no LLM |
 | Compliance | none |
 | Assurance level | **standard**: internet-exposed and handles personal data |
