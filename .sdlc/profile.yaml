@@ -17,7 +17,7 @@ hosting:
   environments: [prod]
 exposure: internet
 data:
-  classification: internal
+  classification: confidential
   pii: true
   payments: false
   health: false
