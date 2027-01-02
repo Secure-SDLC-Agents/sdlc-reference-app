@@ -1,6 +1,6 @@
 # 2. Keep sessions in the database, with random tokens
 
-- Status: proposed
+- Status: accepted
 - Date: 2027-01-02
 
 ## Context

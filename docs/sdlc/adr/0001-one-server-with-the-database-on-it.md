@@ -1,6 +1,6 @@
 # 1. Run the API and the database on one server
 
-- Status: proposed
+- Status: accepted
 - Date: 2027-01-02
 
 ## Context

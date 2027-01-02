@@ -2,8 +2,6 @@
 
 One API process and one PostgreSQL database in containers on one server, behind a reverse proxy. That is enough for the targets: 20 requests per second, 99 % of each month reachable, and restored within 4 hours. What must survive the loss of the server is kept outside it.
 
-Status: a proposal. The owner has not accepted it yet.
-
 ```mermaid
 flowchart LR
   person([Person]) -->|DF-001| proxy

@@ -1,9 +1,9 @@
 # Threat model: sdlc-reference-app
 
-Method: STRIDE for each component and data flow, and abuse cases for each endpoint. The severities are proposals: the owner has not rated the threats yet.
+Method: STRIDE for each component and data flow, and abuse cases for each endpoint. The owner rated each threat on 2027-01-02, by accepting the proposed severities.
 
 - Design: `72a7addfc0fa`
-- Open threats: 7
+- Open threats: 6
 
 ## Coverage
 
@@ -77,6 +77,7 @@ Method: STRIDE for each component and data flow, and abuse cases for each endpoi
 | ARCH-F-0ec1a345babd | I | Database | A copy of the database opens accounts | high | SEC-008, SEC-011, SEC-014, SEC-018 |
 | ARCH-F-1012a11e5f12 | T | DF-005 | Input changes a database query | high | SEC-001, SEC-016 |
 | ARCH-F-1e893bda9526 | D | Backup store | An attacker on the server destroys the backups | high | SEC-018 |
+| ARCH-F-43ea28ad2caa | E | Host | A takeover of the server reaches every account | high | SEC-016, SEC-019, SEC-027 |
 | ARCH-F-549dece23333 | T | API | Known weaknesses in packages, images or the system are used | high | SEC-019 |
 | ARCH-F-5f48015f8112 | T | Pipeline | A malicious package runs in the build | high | SEC-028 |
 | ARCH-F-64882f33a67a | I | DF-001 | Traffic is read on the way | high | SEC-015 |

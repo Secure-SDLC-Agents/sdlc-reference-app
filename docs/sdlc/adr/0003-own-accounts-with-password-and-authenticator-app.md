@@ -1,6 +1,6 @@
 # 3. Own accounts with a password and an authenticator app
 
-- Status: proposed
+- Status: accepted
 - Date: 2027-01-02
 
 ## Context
